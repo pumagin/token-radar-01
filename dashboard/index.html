@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="brand">
+      <svg class="sweep" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="ring"/><circle cx="24" cy="24" r="13" class="ring"/><circle cx="24" cy="24" r="5" class="ring"/><path d="M24 24 L40 12 A21 21 0 0 0 24 3 Z" class="beam"/><circle cx="33" cy="31" r="2.4" class="blip"/><circle cx="15" cy="17" r="1.8" class="blip dim"/></svg>
+      <div>
+        <h1>Token Launch Radar</h1>
+        <p class="tagline">Every protocol that records no token yet, ranked by what a token would be worth if its record stayed as it is — and how to farm it before one exists.</p>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="model-strip" id="model-strip"></div>
+</header>
+
+<main class="layout">
+  <section class="board-pane">
+    <div class="controls">
+      <label class="search"><span>Search</span><input id="q" type="search" placeholder="protocol, category, chain…" autocomplete="off"></label>
+      <label><span>Category</span><select id="cat"></select></label>
+      <label><span>Chain</span><select id="chain"></select></label>
+      <label><span>Signal</span><select id="signal"></select></label>
+      <label class="check"><input id="watch-only" type="checkbox"> Watchlist only</label>
+      <div class="count" id="count"></div>
+    </div>
+    <table class="board" id="board">
+      <thead><tr id="head-row"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="foot" id="foot"></p>
+  </section>
+  <aside class="detail" id="detail" aria-live="polite"></aside>
+</main>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
